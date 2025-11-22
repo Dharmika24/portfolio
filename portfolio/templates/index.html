@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.Tech Student Portfolio</title>
+<style> /* Keyframe Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Global */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #eef1f5;
+    color: #222;
+    line-height: 1.6;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: white;
+    animation: fadeInUp 1.3s ease-out;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    animation: slideIn 0.9s ease-out;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+    animation: slideIn 1.2s ease-out;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    animation: fadeInUp 1s ease;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.18);
+}
+
+section h2 {
+    margin-bottom: 18px;
+    font-size: 26px;
+    color: #333;
+}
+
+/* Lists */
+.skills ul,
+.projects ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li,
+.projects li {
+    background: #f5f7fa;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 12px;
+    transition: 0.25s;
+    border-left: 4px solid #6a5acd;
+    animation: fadeInUp 0.8s ease;
+}
+
+.skills li:hover,
+.projects li:hover {
+    transform: translateX(8px);
+    background: #eceff4;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 1.2s ease;
+}
+
+input,
+textarea {
+    padding: 14px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #6a5acd;
+    background: white;
+    outline: none;
+    transform: scale(1.02);
+}
+
+/* Button */
+button {
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #6a5acd;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: fadeInUp 0.8s ease;
+}
+
+button:hover {
+    background: #5646c4;
+    transform: translateY(-4px);
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>KARAVATI DHARMIKA</h1>
+        <p>B.Tech CSE Student | Python Developer | Web development</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I am a B.Tech Computer Science student passionate about software development,python programming, and problem solving. I enjoy learning modern tools and working on projects that enhance my skills.</p>
+    </section>
+
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Flask</li>
+            <li>SQL</li>
+            
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>calculator</li>
+            <li>Personal Portfolio Website</li>
+            <li>todo list manager</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form action="/contact" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</body>
+</html>
